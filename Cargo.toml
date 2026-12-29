@@ -1,0 +1,71 @@
+[workspace]
+members = [
+    "crates/chess-core",
+    "crates/chess-ai",
+    "crates/draughts-core",
+    "crates/reversi-core",
+    "crates/connect4-core",
+    "crates/morris-core",
+    "crates/gomoku-core",
+    "crates/dots-core",
+    "crates/tablut-core",
+    "crates/quarto-core",
+    "crates/pentago-core",
+    "crates/halma-core",
+    "crates/mancala-core",
+    "crates/backgammon-core",
+    "crates/go-core",
+    "crates/hex-core",
+    "crates/blokus-duo-core",
+    "crates/stratego-core",
+    "crates/games-ui",
+]
+resolver = "3"
+
+[workspace.package]
+version = "2.0.0"
+edition = "2021"
+rust-version = "1.85"
+
+[profile.release]
+lto = true
+codegen-units = 1
+strip = true
+
+# L'IA resta giocabile anche con `cargo run` senza --release
+[profile.dev.package.go-core]
+opt-level = 2
+[profile.dev.package.hex-core]
+opt-level = 2
+[profile.dev.package.blokus-duo-core]
+opt-level = 2
+[profile.dev.package.stratego-core]
+opt-level = 2
+[profile.dev.package.chess-core]
+opt-level = 2
+[profile.dev.package.morris-core]
+opt-level = 2
+[profile.dev.package.connect4-core]
+opt-level = 2
+[profile.dev.package.gomoku-core]
+opt-level = 2
+[profile.dev.package.dots-core]
+opt-level = 2
+[profile.dev.package.tablut-core]
+opt-level = 2
+[profile.dev.package.quarto-core]
+opt-level = 2
+[profile.dev.package.pentago-core]
+opt-level = 2
+[profile.dev.package.halma-core]
+opt-level = 2
+[profile.dev.package.mancala-core]
+opt-level = 2
+[profile.dev.package.backgammon-core]
+opt-level = 2
+[profile.dev.package.reversi-core]
+opt-level = 2
+[profile.dev.package.draughts-core]
+opt-level = 2
+[profile.dev.package.chess-ai]
+opt-level = 2
