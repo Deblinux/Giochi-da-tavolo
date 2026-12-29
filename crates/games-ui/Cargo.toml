@@ -1,0 +1,37 @@
+[package]
+name = "games-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+chess-core = { path = "../chess-core" }
+chess-ai = { path = "../chess-ai" }
+draughts-core = { path = "../draughts-core" }
+reversi-core = { path = "../reversi-core" }
+connect4-core = { path = "../connect4-core" }
+morris-core = { path = "../morris-core" }
+gomoku-core = { path = "../gomoku-core" }
+dots-core = { path = "../dots-core" }
+tablut-core = { path = "../tablut-core" }
+quarto-core = { path = "../quarto-core" }
+halma-core = { path = "../halma-core" }
+pentago-core = { path = "../pentago-core" }
+mancala-core = { path = "../mancala-core" }
+backgammon-core = { path = "../backgammon-core" }
+oware-core = { path = "../oware-core" }
+pente-core = { path = "../pente-core" }
+abalone-core = { path = "../abalone-core" }
+go-core = { path = "../go-core" }
+hex-core = { path = "../hex-core" }
+blokus-duo-core = { path = "../blokus-duo-core" }
+stratego-core = { path = "../stratego-core" }
+eframe = { version = "0.31", default-features = false, features = ["default_fonts", "glow", "x11"] }
+
+[features]
+# Wayland nativo, facoltativo
+wayland = ["eframe/wayland"]
+
+[[bin]]
+name = "giochi"
+path = "src/main.rs"
