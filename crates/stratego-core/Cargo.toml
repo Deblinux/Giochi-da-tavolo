@@ -1,0 +1,4 @@
+[package]
+name = "stratego-core"
+version.workspace = true
+edition.workspace = true
